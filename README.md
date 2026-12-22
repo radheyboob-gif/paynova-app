@@ -13,6 +13,13 @@ PayNova is a Flutter demo app modeled after Google Pay, featuring UPI QR scannin
 - **Success Chime:** Synthesizes a payment confirmation chime directly in Dart using `audioplayers`.
 - **Transaction Receipts & History:** View detailed receipts with copyable transaction IDs.
 - **Direct SMS Notification:** Optionally sends a demo payment SMS when a 10-digit mobile number is present in the UPI ID (`another_telephony` + `permission_handler`).
+- ## Screenshots
+
+<p align="center">
+  <img src="screenshots/img1.jpeg" width="30%" alt="Home Screen" />
+  <img src="screenshots/img2.jpeg" width="30%" alt="QR Scanner" />
+</p>
+
 
 ## Repository Structure
 
@@ -25,3 +32,5 @@ paynova/
 │   └── main.dart          # Complete Flutter application code
 ├── pubspec.yaml           # Flutter dependencies and project metadata
 └── README.md
+
+
