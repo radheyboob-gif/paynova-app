@@ -1,0 +1,18 @@
+name: paynova
+description: PayNova - Google Pay clone demo app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^5.2.3
+  audioplayers: ^6.1.0
+  another_telephony: ^0.4.0
+  permission_handler: ^11.3.1
+
+flutter:
+  uses-material-design: true
